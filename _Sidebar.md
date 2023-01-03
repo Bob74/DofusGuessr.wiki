@@ -1,3 +1,5 @@
 - [Accueil](Home)
 - Fonctionnement
   - [Schéma général](Schéma-général)
+  - [Schéma back](Schéma-back)
+  - [Schéma front](Schéma-front)
