@@ -1,1 +1,3 @@
-- [Home](home)
+- [Accueil](Home)
+- Fonctionnement
+  - [Schéma général](Schéma général)
