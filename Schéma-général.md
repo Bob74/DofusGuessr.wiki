@@ -1,1 +1,1 @@
-![DofusGuessr](https://user-images.githubusercontent.com/9498543/210414263-f5b9e52a-f023-46ce-b85b-f59b344bafcf.png)
+![DofusGuessr-General](https://user-images.githubusercontent.com/9498543/210454969-3e05da8a-ac8d-4f78-a29c-c1752e86c1d1.png)
